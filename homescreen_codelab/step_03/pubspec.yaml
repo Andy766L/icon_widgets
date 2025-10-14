@@ -12,6 +12,7 @@ dependencies:
   cupertino_icons: ^1.0.8
   shared_preferences: ^2.5.3
   home_widget: ^0.8.0
+  icons_launcher: ^3.0.3
 
 dev_dependencies:
   flutter_test:
@@ -25,3 +26,11 @@ flutter:
     - family: Chewy
       fonts:
         - asset: fonts/Chewy-Regular.ttf
+
+icons_launcher:
+  image_path: "assets/icon/icons8-widgets-48.png"
+  platforms:
+    android:
+      enable: true
+    ios:
+      enable: true
